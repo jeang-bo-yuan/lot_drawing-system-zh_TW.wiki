@@ -1,1 +1,1 @@
-Welcome to the lot_drawing-system-zh_TW wiki!
+當啟動程式後，程式會先讓使用者在籤筒中加入籤，之後才會開始抽籤。
